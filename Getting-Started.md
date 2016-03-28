@@ -32,16 +32,15 @@ There are several methods to add new Operators to the Operator shown in the work
 2. Pressing [Tab] to open the QuickCreate-Window
 3. Copy and Pasting Operators
 
-[quote]
 Let's add a Cube:
 1. Click on the workspace background to set the focus.
 2. Press the [Tab]-key to open the ''Quick Create Window''.
 3. Type [C] [U] [B] to search for ''Operators'' related to cubes (Hint: typing "cbe" would also work).
 4. Press the [Return]-key to create the cube.
-[/quote]
 
 
 ![The tooll.io workspace](http://i.imgur.com/ae4eJ9b.gif)
+
 Parameter View
 ===============
 The ''Parameter View'' shows to property of the selected ''Operator''. It has the following areas:
@@ -86,6 +85,7 @@ Operators from the core .lib
 The Operators in `lib.` provide a pool of common building blocks that are shared by many projects. In the workspace, they are rendered with a thin font and you'll get a warning dialog, before modifying them.
 
 Most of the `lib.`-Operators are tested through visual unit-tests that are likely to fail when Operators are broken. You can use the ''Library View'' to get an overview:
+
 Library View and Namespace
 =================
 Everything you create with tooll will be operators that include other operators. Internally, these Operators are stored in a database that isn't optimized for human readability. 
@@ -116,14 +116,13 @@ Locking Selections Views views to make them "sticky"
 As the name suggests, the selection view render what is being selected in the [[Workspace View]]. The initial view-layout has two of them, because when working procedural content, you want to see the impact of your parameter-modifications on the final result. 
 
 To do this, you can "make views sticky":
-[quote]
+
 1. Select a top Operator of a graph
 2. In the top Selection View enable the "Lock" checkbox
 3. Select an Operator further down the graph
 4. Modify it's properties
 
 -> You can observe the final result immediately in the locked Select View
-[/quote]
 
 Navigating inside 3D-views
 --------------------------
