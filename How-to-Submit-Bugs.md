@@ -1,6 +1,7 @@
 Reporting issues
 ===============
-Create *Issues* instead of *Comments*. Only add comments to [[#61|existing bug-reports]], if you are really sure that it is precisely about your problem. Please do *NOT post your reports as comments to topics, esp. not to #13.*.
+Please create  [a new issue](https://github.com/framefield/tooll/issues)) instead of writing us Emails or comments. Other users will probably have the same questions. So it's better to answer them once. Please do *NOT post your reports as comments to wiki-topics.*.
+
 How to describe your problem
 =====================
 
