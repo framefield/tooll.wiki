@@ -1,4 +1,3 @@
-
 General Modifier Keys
 -----------------------
 - [ALT] - Anything related to duplicating and cloning
@@ -38,14 +37,14 @@ Global hotkeys
 
 Selecting and moving keyframes
 -------------------------
-**LMB Click on Keyframe          - Select Keyframe (replacing previous selection)                                                                                
-**Shift + LMB Click on Keyframe  - Add/remove keyframe to selection                                                                                          
-**Control + LMB Click on Keyframe - Remove keyframe from Selection                                                                                          
-**LMB Drag on graph area         - Fence selection (replace to selection)                                                                                        
-**Shift+LMB Drag on graph area   - Fence selection (add to selection)                                                                                          
-**Control+LMB Drag on Background - Fence selection (remove from to selection)                                                                                    
-**Alt-LMB Drag on Keyframes      - Duplicate and move keyframes                                                                                          
-**MMB+Drag on Keyframe           - Move keyframe or selection horizontally or vertically (lock axis after an initial threshold). Ctrl+Alt+Shift unlocks the axis.
+**LMB Click on Keyframe**          - Select Keyframe (replacing previous selection)                                                                                
+**Shift + LMB Click on Keyframe**  - Add/remove keyframe to selection                                                                                          
+**Control + LMB Click on Keyframe** - Remove keyframe from Selection                                                                                          
+**LMB Drag on graph area**         - Fence selection (replace to selection)                                                                                        
+**Shift+LMB Drag on graph area**   - Fence selection (add to selection)                                                                                          
+**Control+LMB Drag on Background** - Fence selection (remove from to selection)                                                                                    
+**Alt-LMB Drag on Keyframes**      - Duplicate and move keyframes                                                                                          
+**MMB+Drag on Keyframe**           - Move keyframe or selection horizontally or vertically (lock axis after an initial threshold). Ctrl+Alt+Shift unlocks the axis.
 
 
 In Selection Views
