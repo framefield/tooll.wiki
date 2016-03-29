@@ -9,34 +9,34 @@ Excellent question! The previous version of Tooll was OpenGL, 3d-framework with 
 
 Oh nooo, Tooll crashes!
 --------------------
-Whenever tooll crashes, we wanna know. Please [[how to submit bugs|create a Bug]] and attach the crash-report.txt. If you can remember what you did before the crash, perfect, But if you can even reproduce the crash, it's quite likely that we fix it right away!
+Whenever tooll crashes, we wanna know. Please  [[report a new issue|how to submit bugs|]] and attach the crash-report.txt. If you can remember what you did before the crash, perfect, But if you can even reproduce the crash, it's quite likely that we fix it right away!
 
 Why 2 L?
 --------
-It's an mislead attempt to be funny. It's a reference to Wer*kk*zeug combined with a hint of the German word [[http://www.dict.cc/german-english/toll.html|toll]]. It's a project title that might be changed later.
+It's an mislead attempt to be funny. It's a reference to Wer*kk*zeug combined with a hint of the German word [toll](http://www.dict.cc/german-english/toll.html). 
 
 
-Using T2
+Using tooll.io
 ==========
 Is there no "project" file? Everything has to be a combination of operators?
 -------
-Yes indeed. The central entry point is the "main"-operator. It's a local(!) user-specific playground. Bigger projects are structured within their own Operators (e.g. "Earth"). These project-Operators have their own namespace (e.g. "project.energy" (both project titles of Square) ). Any Operator-Type created inside an project name-space derives that. By this, things stay halfway organized.
+Yes indeed. The central entry point is the "Default"-operator. It's a local(!) user-specific playground. Bigger projects are structured within their own Operators (e.g. "Square"). These project-Operators have their own namespace (e.g. "projects.square"). Any Operator-Type created inside an project name-space derives that namespace. By this, things stay halfway organized.
 
 How does lighting and shading work
 ---------------------
-Read about this topic more under [[#475|Materials, Lighting and Shading]]
+Read about this topic more under [[Materials, Lighting and Shading]]
+
 Pitfalls
 ========
-
-
 
 Tooll doesn't start (at all)
 ------------------
 Sadly, there are many potential reasons for this behavior. Make sure that:
-- you installed the latest version of [[http://www.microsoft.com/en-us/download/details.aspx?id=30653|.net 4.5]]
-- you have a recent graphics card with latest drivers
-- your Windows is at least Win7
-- your Windows is 64bit
+- You installed the latest version of [[http://www.microsoft.com/en-us/download/details.aspx?id=30653|.net 4.5]]
+- You have a recent graphics card with latest drivers (we require a DirectX11 compatible graphics card)
+- Your Windows is at least Win7
+- Your Windows is 64bit
+- You start tooll with admin rights.
 
 
 Tooll suddenly doesn't start anymore
@@ -46,8 +46,8 @@ Tooll suddenly doesn't start anymore
 Tooll exits with its crash-report window
 ------------
 - Sadly, there're a couple of known ways to crash Tooll. Please check this list first.
-- Can you repeat the problem? Please [[how to submit bugs|report a bug]].
+- Can you reproduce the problem? Great! Please [[report a bug|how to submit bugs]].
 
 Tooll crashes with "The Application stopped working"
 -------------------
-Sadly, it's really hard to determine what went wrong. Often this happens through extreme memory consumption. You can send use the latest Log-File from the `Logs/` folder so we can identify the cause of that.
+Sadly, it's really hard to determine what went wrong. Often this happens through extreme memory consumption. You can send us the latest Log-File from the `Logs/` folder so we might be able to identify the cause of that.
