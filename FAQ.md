@@ -5,7 +5,7 @@ General Topics
 
 Why Windows?
 ------------
-Excellent question! The previous version of Tooll was OpenGL, 3d-framework with which we had a lot of problems. So this time, we decided to try something new and go for Direct-X 11. Additionally C# and .NET is very nice for development. Eventually, we might port T2 to Mac and or even HTML5/JS but for the time being, it's limited to Windows 7.
+Excellent question! The previous version of Tooll was OpenGL, 3d-framework with which we had a lot of problems. So this time, we decided to try something new and go for Direct-X 11. Additionally C# and .NET is very nice for development. Eventually, we might port T2 to Mac and or even HTML5/JS but for the time being, it's limited to Windows.
 
 Oh nooo, Tooll crashes!
 --------------------
