@@ -1,11 +1,6 @@
 Reporting issues
 ===============
- 
-[quote]
-[[http://tooll.framefield.com/index.php?go=taskNewBug&parent_task=61&from=4a75abcdcc61e448ccaf5fa48094c3bd|Click here]] to submit a new bug.
-[/quote]
-
-Create *Bugs* instead of *Comments*. Only add comments to [[#61|existing bug-reports]], if you are really sure that it is precisely about your problem. Please do *NOT post your reports as comments to topics, esp. not to #13.*.
+Create *Issues* instead of *Comments*. Only add comments to [[#61|existing bug-reports]], if you are really sure that it is precisely about your problem. Please do *NOT post your reports as comments to topics, esp. not to #13.*.
 How to describe your problem
 =====================
 
