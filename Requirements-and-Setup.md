@@ -11,7 +11,9 @@ Installation
 
 As Binary
 -----------
-Either download the latest [released binary](https://github.com/framefield/tooll/releases).
+1. Download the latest [released binary](https://github.com/framefield/tooll/releases).
+2. Unpack the archive somewhere on your machine, e.g. on the Desktop
+3. Tooll doesn't need to be installed. It's a self-contained folder.
 
 Compile Source Code
 --------------------
