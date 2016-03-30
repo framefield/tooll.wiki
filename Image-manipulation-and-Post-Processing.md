@@ -1,1 +1,1 @@
-[![Watch Tutorial](http://i.imgur.com/YQ4lWK3.png)](https://www.youtube.com/watch?v=1XPpi1GQeWQ)
+[![Watch Tutorial](http://i.imgur.com/YQ4lWK3.png)](https://youtu.be/1XPpi1GQeWQ?t=12m33s)
