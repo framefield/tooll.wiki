@@ -61,12 +61,17 @@ Files & Directories
 Error-Messages
 ==============
 Avoid exclamation marks and trailing ellipsis (unless the action is ongoing):
+
 > Created missing directory 'Config'!     <-- Ugly`
+
 > Created missing directory 'Config'...   <-- WRONG`
+
 > Creating missing directory 'Config'.     <-- Better`
 
 Put strings-values, filenames, and directories into '':
+
 > Creating Config...   <-- WRONG
+
 > Creating missing directory 'Config'.     <-- Better
 
 Write sentences and end them with a period:
@@ -74,14 +79,19 @@ Write sentences and end them with a period:
 > CFound DirectX Device with feature level {0}.  <-- Better
 
 Avoid abbreviations:
+
 > Op {0} is referenced but not existing!   
+
 > Referenced undefined operator: {0}.          <-- Better
 
 Assume others will read your message
+
 > found op impl in core: {0}       <--- WTF?!
 
 Avoid unneccessary capitals
+
 > {0} : FAILED to update reference
+
 > Failed to update test reference for {0}.   <-- Better
 
 Using Error-Levels in Operator-Log-Messages
