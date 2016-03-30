@@ -1,4 +1,4 @@
-Welcome to the tooll wiki!
+Welcome to the TOOLL.io wiki! Here we write our documentation and discuss what's coming next.
 
 - [[About this Wiki]]
 
@@ -36,3 +36,4 @@ More
 Discussion
 ===========
 - [[Future UI Improvements]]
+- [[Operators that would be nice to have]]
