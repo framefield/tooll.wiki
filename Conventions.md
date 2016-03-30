@@ -76,6 +76,7 @@ Put strings-values, filenames, and directories into '':
 
 Write sentences and end them with a period:
 > CFound DirectX Device with feature level {0}   <-- WRONG
+
 > CFound DirectX Device with feature level {0}.  <-- Better
 
 Avoid abbreviations:
