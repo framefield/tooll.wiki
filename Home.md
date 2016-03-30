@@ -17,7 +17,7 @@ User-Manual
 
 Advanced Topics:
 - [[Exporting a production]]
-- [[Render an image sequences with RenderImageSequence-Operator]]
+- [[Render as Image-Sequence]]
 - [[Settings]]
 - [[Sharing Assets With Dropbox]]
 - [[Updating Tooll]]
