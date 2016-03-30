@@ -16,7 +16,7 @@ If you want to do graphics development
 
 If you want to improve the UI
 -------------------------
-- There are many potential enhancements and inconsistencies, we would love to get help with. We are very sensitive regarding FeatureBloat, so before starting features, you should create an issue first so we can discuss if the features fits into the UI-concept and how it can be user-tested before implementation. Also checkout the [[UI enhancements]]
+- There are many potential enhancements and inconsistencies, we would love to get help with. We are very sensitive regarding FeatureBloat, so before starting features, you should create an issue first so we can discuss if the features fits into the UI-concept and how it can be user-tested before implementation. Also checkout the [[Future UI Improvements]]
 - If you're an expert in WPF/XAML development you can help use to optimize performance of the UI.
 
 ***
