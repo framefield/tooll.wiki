@@ -32,7 +32,7 @@ Pitfalls
 Tooll doesn't start (at all)
 ------------------
 Sadly, there are many potential reasons for this behavior. Make sure that:
-- You installed the latest version of [[http://www.microsoft.com/en-us/download/details.aspx?id=30653|.net 4.5]]
+- You installed the latest version of [.net 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653).
 - You have a recent graphics card with latest drivers (we require a DirectX11 compatible graphics card)
 - Your Windows is at least Win7
 - Your Windows is 64bit
