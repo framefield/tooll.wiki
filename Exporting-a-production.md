@@ -1,4 +1,4 @@
-There are two ways to get your work out of Tooll, via realtime-playback with the Player or by [Render as Image-Sequence]].
+There are two ways to get your work out of Tooll, via realtime-playback with the Player or by [[Render as Image-Sequence]].
 
 The workflow for interactive playback is not finished yet.
 
