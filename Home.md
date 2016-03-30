@@ -30,6 +30,7 @@ More
 - [[Known Issues]]
 - [[FAQ]]
 - [[Contribute]]
+- [[Conventions]]
 
 
 Discussion
