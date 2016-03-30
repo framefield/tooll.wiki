@@ -1,5 +1,4 @@
-[![Watch Tutorial](http://i.imgur.com/NpwEcfh.png)](https://youtu.be/1XPpi1GQeWQ?t=19m31s)
-Click image above to watch a tutorial.
+[![Watch Tutorial](http://i.imgur.com/331wP0D.png)](https://youtu.be/1XPpi1GQeWQ?t=19m31s)
 
 Operators vs. Operator-Definitions
 =======================
