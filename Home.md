@@ -29,7 +29,7 @@ More
 - [[Hotkeys]]
 - [[Known Issues]]
 - [[FAQ]]
-- [[How to Contribute]]
+- [[Contribute]]
 
 
 Discussion
