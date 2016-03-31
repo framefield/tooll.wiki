@@ -37,7 +37,14 @@ For object-initializer put the curly braces below the created object:
 	                        Format = Format.B8G8R8A8_UNorm
 	                    };
 For Lambda-function with more than one line, place the curly braces below the lambda variable:
+
 	Inputs.ForEach(i =>
+	               {
+	                   ...
+	               });
+or
+
+	await Task.Run(() =>
 	               {
 	                   ...
 	               });
