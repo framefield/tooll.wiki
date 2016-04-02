@@ -1,3 +1,4 @@
+#Future UI Improvements _neeca
 just wanted to add this page for some things i would like to alter and/or add
 
 - i gonna try to keep this up-to-date
