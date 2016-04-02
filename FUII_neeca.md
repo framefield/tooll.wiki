@@ -17,6 +17,7 @@ just wanted to add this page for some things i would like to alter and/or add
   * `rename`, not actually needed, but hey... whatever ;D
   * what else?
 * maybe a drag&drop-option to organize the layouts 
+* Add Color and Composition views to the View menu 
 
 ____
 
