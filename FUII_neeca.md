@@ -1,4 +1,4 @@
-#Future UI Improvements _neeca
+#Future UI Improvements //_neeca
 just wanted to add this page for some things i would like to alter and/or add
 
 - i gonna try to keep this up-to-date
@@ -9,7 +9,8 @@ just wanted to add this page for some things i would like to alter and/or add
 * save current layout on shutDown and load it on startUp
 
 > i would like to save it in the xml before they `<Layouts>...</Layouts>` in `<tmp>...</tmp>` [or however you wanna name it] and overwrite it on every shutDown -> this way i don't have to alter thaaat many lines in the current code.
-alternatively: write it inside the `<Layouts>...</Layouts>`-note but use another inside note (like `<TmpLayout>...</TmpLayout>`) -> would have about the same effect, but looks more organized ;3
+
+> alternatively: write it inside the `<Layouts>...</Layouts>`-note but use another inside note (like `<TmpLayout>...</TmpLayout>`) -> would have about the same effect, but looks more organized ;3
 
 * add a right-click menu
   * `delete layout`, that allows you to delete layouts in-between and not only the last one
