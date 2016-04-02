@@ -37,14 +37,14 @@ Global hotkeys
 
 Edit Menu Functions
 --------------------------------
-**Ctrl + z**                       - Undo 
-**Ctrl + y**                       - Redo 
-**Ctrl + c**                       - Copy 
-**Ctrl + x**                       - Cut 
-**Ctrl + v**                       - Paste 
-**Ctrl + f**                       - Search for Operator 
-**Ctrl + h**                       - Search and Replace 
-**Tab**                            - Create Operator (or just double-click on the empty background) 
+* **Ctrl + z**                       - Undo 
+* **Ctrl + y**                       - Redo 
+* **Ctrl + c**                       - Copy 
+* **Ctrl + x**                       - Cut 
+* **Ctrl + v**                       - Paste 
+* **Ctrl + f**                       - Search for Operator 
+* **Ctrl + h**                       - Search and Replace 
+* **Tab**                            - Create Operator (or just double-click on the empty background) 
 
 
 
