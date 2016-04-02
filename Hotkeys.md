@@ -44,7 +44,7 @@ Edit Menu Functions
 * **Ctrl + v**                       - Paste 
 * **Ctrl + f**                       - Search for Operator 
 * **Ctrl + h**                       - Search and Replace 
-* **Tab**                            - Create Operator (or just double-click on the empty background) 
+* **Tab**                            - Create Operator (or just double-click on the empty background area) 
 
 
 
