@@ -8,9 +8,7 @@ just wanted to add this page for some things i would like to alter and/or add
 ### layouts
 * save current layout on shutDown and load it on startUp
 
-> i would like to save it in the xml before they `<Layouts>...</Layouts>` in `<tmp>...</tmp>` [or however you wanna name it] and overwrite it on every shutDown -> this way i don't have to alter thaaat many lines in the current code.
-
-> alternatively: write it inside the `<Layouts>...</Layouts>`-note but use another inside note (like `<TmpLayout>...</TmpLayout>`) -> would have about the same effect, but looks more organized ;3
+> gonna save it `<Layouts><LastLayout>`...here...`</LastLayout><Layout name="1"/>[...]</Layouts>`
 
 * add a right-click menu
   * `delete layout`, that allows you to delete layouts in-between and not only the last one
@@ -48,3 +46,5 @@ I would love to see some kind of "unified" handling of these things. (I know it 
 i know i'm missing a lot of details, but i don't wanna spam too much here. i think i would have to create a new project page for this anyway - but i am not at that point, yet. (if i ever reach that point... at all xD)
 
 > i would like to start this with the shortcut handler, maybe even still under your namespace, but design it so that i can migrate and expand it pretty easily.
+
+> UPDATE: nope... the graphics are first, because i'm gonna try to migrate dis to the AvalonDock2 version... maybe that one is a bit better than the current 1.3.0 version (very slow, seems even buggy)
