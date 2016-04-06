@@ -48,3 +48,10 @@ i know i'm missing a lot of details, but i don't wanna spam too much here. i thi
 > i would like to start this with the shortcut handler, maybe even still under your namespace, but design it so that i can migrate and expand it pretty easily.
 
 > UPDATE: nope... the graphics are first, because i'm gonna try to migrate dis to the AvalonDock2 version... maybe that one is a bit better than the current 1.3.0 version (very slow, seems even buggy)
+
+my loose To-Do:
+- [x] Add ColorPicker to _View
+- [ ] Add CompositionView to _View *-> delayed*
+- [ ] add CheckBox for "evaluate onSelection" - the "S"-thingy from werkkzeug *-> delayed*
+- [ ] load default/LastLayout on startUp *-> delayed*
+- [ ] migrate to AvalanDock2
