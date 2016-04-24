@@ -36,4 +36,5 @@ More
 Discussion
 ===========
 - [[Future UI Improvements]]
+- [[Feature Requests]]
 - [[Operators that would be nice to have]]
