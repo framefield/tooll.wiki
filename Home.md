@@ -31,7 +31,7 @@ More
 - [[FAQ]]
 - [[Contribute]]
 - [[Conventions]]
-
+- [[Adding a new font]]
 
 Discussion
 ===========
