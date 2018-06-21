@@ -15,7 +15,7 @@ Spacing: 2x2
 [x] Equalize the cell heights  
 Width x Height: 4096 x 4096  
 Bit depth: 32  
-Presets: White text with alpha
+Presets: White text with alpha  
 Font descriptor: XML  
 Textures: PNG  
 
