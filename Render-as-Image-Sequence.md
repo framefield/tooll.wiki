@@ -11,3 +11,6 @@ Rough workflow
 And yes: that's awkward and eventually will by improved :-)
 
 Tipp: You can change the format string to something like ... `Somename-[FFFF].png`.
+
+Alternative:
+1. Instead of [[RenderImageSequence-Operator]] use Scene-output to [[RenderToImage-Operator]] to [[RenderImagesToFile-Operator]]; rest stays the same
