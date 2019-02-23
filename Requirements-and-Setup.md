@@ -23,6 +23,6 @@ Or from setup with source-code and git-Operator usage...
 2. Download and copy the required assets into the directory: `http://framefield.com/media/download/t2/tooll-assets-common.zip`
 3. Open `Framefield.sln` with VisualStudio
 4. Build solution.
-5. Start Tooll. It will automatically fetch all Operators from `git@github.com/framefield/tooll_operators.git`.
+5. Start Tooll. It will automatically fetch all Operators via `git clone git@github.com:framefield/tooll_operators.git`.
 
 For the 2nd approach you need to add your [ssh-keys to github](https://help.github.com/articles/generating-an-ssh-key/). 
